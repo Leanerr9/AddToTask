@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- <link rel="stylesheet" href="task.css"> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/bb2f56b434.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <article>
+            <section class="userTask">
+                <h2> My Projects</h2>
+                <input class="addTask" type="text" placeholder="Enter New Project">
+                <button class="btn">Add</button>
+                <ul class="task-list">
+                    <li class="active"></li>
+                </ul>
+            </section>
+            <section class="view">
+                <!-- <aside>
+                <h3>Ongoing</h3>
+                <h3>Pending</h3>
+                <h3>Completed</h3>
+                </aside> -->
+                <main>
+                    <h1>Task <i class="fa-solid fa-list-check"></i> </h1>
+                    <nav>
+                        <p>Current Project</p>
+                        <p><span>/</span></p>
+                    </nav>
+
+                    <ul class="ToDo" id="todo-list">
+                    </ul>
+
+                    <form action="">
+                        <button class="addBtn">+</button>  
+                        <input type="text"
+                         placeholder="Enter New Task">
+                    </form>
+                </main>
+                 <footer class="clear">
+                        <p> Clear Completed Tasks</p>
+                        <p>Delete Project</p>
+                    </footer>
+            </section>
+
+    <div class="form-container">
+        <h1>New Task</h1>
+    <form action="" id="task-add">
+        <fieldset>
+            <legend>Task Info</legend>
+            <label for="Task Name">Task Name:</label>
+            <input type="text" id="name" name="name" required>
+            <hr>
+            <label for="Description">Description:</label>
+            <textarea name="Description" id="Description"></textarea>
+            <hr>
+            <label for="duedate">Due Date:</label>
+            <input type="date" id="dueDate" value=""
+             min="2025-08-10" max="2030-12-31" required>
+             <hr>
+             <label for="notes">Addition Notes:</label>
+             <input type="text" id="note">
+             <hr>
+
+        <div class="priority-group">
+            <div class="radio-option">
+             <label for="priority-high">High</label>
+             <input type="radio" id="priority-high" value="high" name="option" required>
+            </div>
+            <div class="radio-option">
+             <label for="priority-medium">Medium</label>
+             <input type="radio" id="priority-medium" value="medium" name="option">
+            </div>
+            <div class="radio-option">
+             <label for="priority-low">Low</label>
+             <input type="radio" id="priority-low" value="low" name="option">
+            </div>
+        </div>
+
+        <div class="complete">
+             <button type="reset">Reset</button>
+             <button type="submit">Submit</button>
+        </div>
+        </fieldset>
+    </form>
+    </div> 
+    </div>
+</article>
+
+    <script src="/dist/main.js"></script>
+    
+</body>
+</html>
